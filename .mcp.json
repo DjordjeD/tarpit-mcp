@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "tarpit": {
+      "command": "uv",
+      "args": ["run", "tarpit-mcp"],
+      "description": "Socratic startup ideation tools for hackathons. Checks ideas against YC tarpit patterns, YC Requests for Startups (Summer 2026), customer validation, chicken-and-egg risk, and hackathon scope."
+    }
+  }
+}
