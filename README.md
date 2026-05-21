@@ -27,7 +27,7 @@ That's the only requirement. Claude Code is free to get started.
 ## Install in 30 seconds
 
 ```bash
-git clone https://github.com/djordje/tarpit-mcp
+git clone https://github.com/DjordjeD/tarpit-mcp
 cd tarpit-mcp
 bash setup.sh
 ```
